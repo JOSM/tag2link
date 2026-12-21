@@ -1,6 +1,6 @@
 {
   "data_format": 1,
-  "data_updated": "20261121T160000Z",
+  "data_updated": "20261221T170000Z",
   "project": {
     "name": "tag2link",
     "description": "Formatter URLs for OpenStreetMap tags",
@@ -130,8 +130,16 @@
       "description": "https://www.wikidata.org/entity/$1"
     },
     {
+      "key": "communication:amateur_radio:pota",
+      "description": "https://pota.app/park/$1"
+    },
+    {
       "key": "construction:website",
       "description": "$1"
+    },
+    {
+      "key": "contact:bluesky",
+      "description": "https://bsky.app/profile/$1"
     },
     {
       "key": "contact:booking",
@@ -204,10 +212,6 @@
     {
       "key": "contact:mastodon",
       "description": "https://fedirect.toolforge.org/?id=$1"
-    },
-    {
-      "key": "contact:mastodon",
-      "description": "https://wikidata-externalid-url.toolforge.org/?p=4033&id=$1"
     },
     {
       "key": "contact:mobile",
@@ -459,7 +463,7 @@
     },
     {
       "key": "destination:ref:wikidata:lanes",
-      "description": "http://www.wikidata.org/entity/$1"
+      "description": "https://www.wikidata.org/entity/$1"
     },
     {
       "key": "destination:wikidata",
@@ -467,7 +471,7 @@
     },
     {
       "key": "dhm_id",
-      "description": "https://www.molens.nl/molen/zoek-een-molen/molendetail/?molenid=$1"
+      "description": "https://www.molens.nl/node/$1"
     },
     {
       "key": "disused:brand:wikidata",
@@ -534,8 +538,8 @@
       "description": "https://www.wikidata.org/entity/$1"
     },
     {
-      "key": "former_operator:wikipedia",
-      "description": "https://www.wikidata.org/entity/$1"
+      "key": "fotoshi",
+      "description": "https://fotoshi.com/photo/$1"
     },
     {
       "key": "founder:wikipedia",
@@ -1394,6 +1398,10 @@
       "description": "https://wiki.openstreetmap.org/wiki/Key:ref:CH:kantonsnum#$1"
     },
     {
+      "key": "ref:CH:MiS",
+      "description": "https://umap.osm.ch/fr/map/milestones-in-switzerland_11134?feature=/$1/"
+    },
+    {
       "key": "ref:CH:UID",
       "description": "https://www.uid.admin.ch/Detail.aspx?uid_id=$1"
     },
@@ -2210,6 +2218,14 @@
       "description": "https://map.stockholmarchipelagotrail.com/api/objects/$1"
     },
     {
+      "key": "ref:streetartcities",
+      "description": "https://streetartcities.com/markers/$1"
+    },
+    {
+      "key": "ref:streetartcities",
+      "description": "https://streetartcities.com/markers/$1"
+    },
+    {
       "key": "ref:supercharge_info",
       "description": "https://supercharge.info/map?siteID=$1"
     },
@@ -2228,6 +2244,10 @@
     {
       "key": "ref:swetrails",
       "description": "https://swetrails.com/sv/poi/$1"
+    },
+    {
+      "key": "ref:tenbruggencate",
+      "description": "https://zoeken.allemolens.nl/TENBRUGGENCATENUMMER/$1"
     },
     {
       "key": "ref:tesla",
@@ -2263,7 +2283,7 @@
     },
     {
       "key": "ref:US:EIA",
-      "description": "https://www.datacommons.org/browser/eia/pp/$1"
+      "description": "https://www.eia.gov/electricity/data/browser/#/plant/$1"
     },
     {
       "key": "ref:US:EIA",
@@ -2275,7 +2295,7 @@
     },
     {
       "key": "ref:US:EIA",
-      "description": "https://www.eia.gov/electricity/data/browser/#/plant/$1"
+      "description": "https://www.datacommons.org/browser/eia/pp/$1"
     },
     {
       "key": "ref:US:EPA",
@@ -2627,10 +2647,6 @@
     },
     {
       "key": "website:en",
-      "description": "$1"
-    },
-    {
-      "key": "website:facebook",
       "description": "$1"
     },
     {
