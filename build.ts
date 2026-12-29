@@ -50,7 +50,7 @@ async function writeWikidataSophoxRules(): Promise<
 > {
   const osm_wikidata = await parse_osm_wikidata();
   const fromWikidata = await sparql(
-    "https://query.wikidata.org/sparql",
+    "https://query-next.wikidata.org/sparql",
     "tag2link.wikidata.sparql",
   );
   // we used to have sparql("https://sophox.org/sparql", "tag2link.sophox.sparql"), but that was extremely outdated
